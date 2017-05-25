@@ -3,6 +3,12 @@ Welcome to the news- wiki!
 附图：
 ***
 ![](https://github.com/Zhengtianqi/news-/blob/master/IMG_0012.JPG)
-![](https://github.com/Zhengtianqi/news-/blob/master/IMG_0012.JPG)
-![](https://github.com/Zhengtianqi/news-/blob/master/IMG_0012.JPG)
+![](https://github.com/Zhengtianqi/news-/blob/master/IMG_0013.JPG)
+![](https://github.com/Zhengtianqi/news-/blob/master/IMG_0014.JPG)
+![](https://github.com/Zhengtianqi/news-/blob/master/IMG_0015.JPG)
+![](https://github.com/Zhengtianqi/news-/blob/master/IMG_0016.JPG)
+![](https://github.com/Zhengtianqi/news-/blob/master/IMG_0017.JPG)
+![](https://github.com/Zhengtianqi/news-/blob/master/IMG_0018.JPG)
+![](https://github.com/Zhengtianqi/news-/blob/master/IMG_0019.JPG)
+![](https://github.com/Zhengtianqi/news-/blob/master/IMG_00120.JPG)
 ***
